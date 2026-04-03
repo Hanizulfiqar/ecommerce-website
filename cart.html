@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Brand</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <!-- First Row: Logo, Search, Icons -->
+            <div class="navbar-top">
+                <div class="logo">
+                    <i class="fas fa-cube"></i> <span>Brand</span>
+                </div>
+
+                <div class="search-container">
+                    <input type="text" placeholder="Search" class="search-input">
+                    <select class="category-select">
+                        <option>All category</option>
+                        <option>Electronics</option>
+                        <option>Clothing</option>
+                        <option>Home & Garden</option>
+                        <option>Sports</option>
+                    </select>
+                    <button class="search-btn">Search</button>
+                </div>
+
+                <div class="nav-icons">
+                    <select class="language-select">
+                        <option>English, USD</option>
+                        <option>English, EUR</option>
+                    </select>
+                    <select class="region-select">
+                        <option>Ship to 🇩🇪</option>
+                        <option>🇺🇸 USA</option>
+                        <option>🇬🇧 UK</option>
+                    </select>
+                    <button class="icon-btn"><i class="fas fa-user"></i></button>
+                    <button class="icon-btn"><i class="fas fa-envelope"></i></button>
+                    <button class="icon-btn"><i class="fas fa-heart"></i></button>
+                    <a href="cart.html" class="icon-btn"><i class="fas fa-shopping-cart"></i></a>
+                </div>
+            </div>
+
+            <!-- Second Row: Category Button & Menu Links -->
+            <div class="navbar-bottom">
+                <div class="category-menu">
+                    <a href="category.html" class="category-btn">
+                        <i class="fas fa-bars"></i> All category
+                    </a>
+                </div>
+                <div class="nav-menu">
+                    <a href="category.html" class="menu-link">All category</a>
+                    <a href="#" class="menu-link">Hot offers</a>
+                    <a href="#" class="menu-link">Gift boxes</a>
+                    <a href="#" class="menu-link">Projects</a>
+                    <a href="#" class="menu-link">Menu item</a>
+                    <a href="#" class="menu-link">Help</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main>
+
+        <!-- CART PAGE -->
+        <div id="cart-page">
+            <div class="container">
+                <div style="padding: 20px 0; border-bottom: 1px solid #e0e0e0;">
+                    <nav style="font-size: 14px; color: #666; margin-bottom: 10px;">
+                        <a href="index.html" style="color: #0066ff; text-decoration: none;">Home</a> >
+                        <span>Shopping Cart</span>
+                    </nav>
+                    <h1 style="font-size: 24px;">Shopping Cart</h1>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 350px; gap: 40px; margin-top: 30px;">
+
+                    <!-- Cart Items -->
+                    <div>
+                        <div style="background: white; border: 1px solid #e0e0e0; border-radius: 8px; overflow: hidden;">
+                            <div style="padding: 20px; border-bottom: 1px solid #e0e0e0;">
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <input type="checkbox" style="width: 18px; height: 18px;">
+                                    <span style="font-weight: 600;">Select all items (2 items)</span>
+                                </div>
+                            </div>
+
+                            <!-- Cart Item 1 -->
+                            <div style="padding: 20px; border-bottom: 1px solid #e0e0e0;">
+                                <div style="display: flex; gap: 20px;">
+                                    <input type="checkbox" checked style="width: 18px; height: 18px; margin-top: 10px;">
+                                    <img src="assets/images/tech/6.png" alt="Samsung Galaxy S23 Ultra" style="width: 80px; height: 80px; object-fit: contain; background: #f5f5f5; border-radius: 4px;">
+                                    <div style="flex: 1;">
+                                        <h4 style="margin-bottom: 5px;">Samsung Galaxy S23 Ultra Smartphone</h4>
+                                        <p style="color: #666; font-size: 14px; margin-bottom: 10px;">Color: Black, Storage: 256GB</p>
+                                        <div style="display: flex; align-items: center; gap: 15px;">
+                                            <div style="font-size: 18px; font-weight: 600; color: #ff9800;">$999.50</div>
+                                            <div style="color: #999; text-decoration: line-through;">$1,199.00</div>
+                                            <div style="color: #ff3d3d; font-size: 12px;">-17%</div>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 10px;">
+                                        <button style="background: none; border: none; color: #666; cursor: pointer; font-size: 16px; transition: all 0.2s ease;" onmouseover="this.style.color='#ff3d3d'" onmouseout="this.style.color='#666'">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                        <div style="display: flex; align-items: center; border: 1px solid #e0e0e0; border-radius: 6px; background: white;">
+                                            <button style="padding: 8px 12px; border: none; background: transparent; cursor: pointer; color: #0066ff; font-weight: 600; transition: all 0.2s ease;" onmouseover="this.style.background='#e8f1ff'" onmouseout="this.style.background='transparent'">−</button>
+                                            <input type="text" value="1" style="width: 40px; text-align: center; border: none; padding: 8px; font-weight: 500;">
+                                            <button style="padding: 8px 12px; border: none; background: transparent; cursor: pointer; color: #0066ff; font-weight: 600; transition: all 0.2s ease;" onmouseover="this.style.background='#e8f1ff'" onmouseout="this.style.background='transparent'">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Cart Item 2 -->
+                            <div style="padding: 20px;">
+                                <div style="display: flex; gap: 20px;">
+                                    <input type="checkbox" checked style="width: 18px; height: 18px; margin-top: 10px;">
+                                    <img src="assets/images/tech/8.png" alt="Apple iPhone 14 Pro Max" style="width: 80px; height: 80px; object-fit: contain; background: #f5f5f5; border-radius: 4px;">
+                                    <div style="flex: 1;">
+                                        <h4 style="margin-bottom: 5px;">Apple iPhone 14 Pro Max Smartphone</h4>
+                                        <p style="color: #666; font-size: 14px; margin-bottom: 10px;">Color: Space Gray, Storage: 128GB</p>
+                                        <div style="display: flex; align-items: center; gap: 15px;">
+                                            <div style="font-size: 18px; font-weight: 600; color: #ff9800;">$1,199.50</div>
+                                            <div style="color: #999; text-decoration: line-through;">$1,399.00</div>
+                                            <div style="color: #ff3d3d; font-size: 12px;">-14%</div>
+                                        </div>
+                                    </div>
+                                    <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 10px;">
+                                        <button style="background: none; border: none; color: #666; cursor: pointer; font-size: 16px; transition: all 0.2s ease;" onmouseover="this.style.color='#ff3d3d'" onmouseout="this.style.color='#666'">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                        <div style="display: flex; align-items: center; border: 1px solid #e0e0e0; border-radius: 6px; background: white;">
+                                            <button style="padding: 8px 12px; border: none; background: transparent; cursor: pointer; color: #0066ff; font-weight: 600; transition: all 0.2s ease;" onmouseover="this.style.background='#e8f1ff'" onmouseout="this.style.background='transparent'">−</button>
+                                            <input type="text" value="1" style="width: 40px; text-align: center; border: none; padding: 8px; font-weight: 500;">
+                                            <button style="padding: 8px 12px; border: none; background: transparent; cursor: pointer; color: #0066ff; font-weight: 600; transition: all 0.2s ease;" onmouseover="this.style.background='#e8f1ff'" onmouseout="this.style.background='transparent'">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Continue Shopping -->
+                        <div style="margin-top: 20px; text-align: center;">
+                            <a href="category.html" style="display: inline-block; padding: 12px 24px; background: white; border: 1px solid #e0e0e0; border-radius: 4px; text-decoration: none; color: #333;">
+                                <i class="fas fa-arrow-left" style="margin-right: 8px;"></i> Continue Shopping
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Order Summary -->
+                    <div>
+                        <div style="background: white; border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px;">
+                            <h3 style="margin-bottom: 20px;">Order Summary</h3>
+
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                                <span>Subtotal (<span data-item-count>2 items</span>)</span>
+                                <span data-subtotal>$2,199.00</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                                <span>Shipping</span>
+                                <span>$0.00</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                                <span>Tax</span>
+                                <span data-tax>$219.90</span>
+                            </div>
+                            <div style="border-top: 1px solid #e0e0e0; padding-top: 15px; margin-bottom: 20px;">
+                                <div style="display: flex; justify-content: space-between; font-size: 18px; font-weight: 600;">
+                                    <span>Total</span>
+                                    <span data-total>$2,418.90</span>
+                                </div>
+                            </div>
+
+                            <button style="width: 100%; padding: 15px; background: #ff9800; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; margin-bottom: 15px; transition: all 0.3s ease;" onmouseover="this.style.background='#e68900'" onmouseout="this.style.background='#ff9800'">
+                                Proceed to Checkout
+                            </button>
+
+                            <div style="text-align: center; margin-bottom: 20px;">
+                                <span style="color: #666; font-size: 14px;">or</span>
+                            </div>
+
+                            <button style="width: 100%; padding: 15px; background: #4267b2; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; margin-bottom: 10px; transition: all 0.3s ease;" onmouseover="this.style.background='#324da6'" onmouseout="this.style.background='#4267b2'">
+                                <i class="fab fa-facebook" style="margin-right: 8px;"></i> Continue with Facebook
+                            </button>
+
+                            <button style="width: 100%; padding: 15px; background: #4285f4; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; transition: all 0.3s ease;" onmouseover="this.style.background='#3367d6'" onmouseout="this.style.background='#4285f4'">
+                                <i class="fab fa-google" style="margin-right: 8px;"></i> Continue with Google
+                            </button>
+                        </div>
+
+                        <!-- Promo Code -->
+                        <div style="background: white; border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin-top: 20px;">
+                            <h4 style="margin-bottom: 15px;">Have a promo code?</h4>
+                            <div style="display: flex; gap: 10px;">
+                                <input type="text" placeholder="Enter promo code" style="flex: 1; padding: 10px; border: 1px solid #e0e0e0; border-radius: 4px;">
+                                <button style="padding: 10px 20px; background: #333; color: white; border: none; border-radius: 4px; cursor: pointer;">Apply</button>
+                            </div>
+                        </div>
+
+                        <!-- Payment Methods -->
+                        <div style="background: white; border: 1px solid #e0e0e0; border-radius: 8px; padding: 20px; margin-top: 20px;">
+                            <h4 style="margin-bottom: 15px;">Accepted Payment Methods</h4>
+                            <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+                                <i class="fab fa-cc-visa" style="font-size: 24px; color: #1a1f71;"></i>
+                                <i class="fab fa-cc-mastercard" style="font-size: 24px; color: #ff5f00;"></i>
+                                <i class="fab fa-cc-amex" style="font-size: 24px; color: #006fcf;"></i>
+                                <i class="fab fa-cc-paypal" style="font-size: 24px; color: #003087;"></i>
+                                <i class="fab fa-apple-pay" style="font-size: 24px; color: #000;"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <i class="fas fa-cube"></i> Brand
+                </div>
+                <p>Best information about the company goes here but now let's make do with something simple</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="index.html">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="category.html">Categories</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Partnership</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Find store</a></li>
+                    <li><a href="#">Blogs</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Information</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Money Refund</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>For users</h4>
+                <ul>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">My Orders</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Get app</h4>
+                <p>App Store or Google Play</p>
+                <div style="display: flex; gap: 10px; margin-top: 10px;">
+                    <button style="padding: 8px 12px; background: white; border: 1px solid #e0e0e0; border-radius: 4px; cursor: pointer;">
+                        <i class="fab fa-apple"></i> App Store
+                    </button>
+                    <button style="padding: 8px 12px; background: white; border: 1px solid #e0e0e0; border-radius: 4px; cursor: pointer;">
+                        <i class="fab fa-google-play"></i> Google Play
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div style="border-top: 1px solid #e0e0e0; padding: 20px 0; margin-top: 40px;">
+            <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+                <p style="color: #666; margin: 0;">© 2023 Ecommerce. All rights reserved</p>
+                <div style="display: flex; gap: 20px; align-items: center;">
+                    <select style="padding: 8px 12px; border: 1px solid #e0e0e0; border-radius: 4px;">
+                        <option>English</option>
+                        <option>Spanish</option>
+                        <option>French</option>
+                    </select>
+                    <div style="display: flex; justify-content: center; gap: 10px;">
+                        <i class="fab fa-cc-mastercard" style="font-size: 20px; color: #ff5f00;"></i>
+                        <i class="fab fa-cc-visa" style="font-size: 20px; color: #1a1f71;"></i>
+                        <i class="fab fa-cc-paypal" style="font-size: 20px; color: #003087;"></i>
+                        <i class="fab fa-apple-pay" style="font-size: 20px; color: #000;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
